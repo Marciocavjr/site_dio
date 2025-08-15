@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Primeiros Passos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main>
+        <header>
+            <h1 id="inicio">Meus Primeiros Passos com HTML com o Curso DIO</h1>
+            <p class="inicio">
+                O HTML (HyperText Markup Language) é o alicerce da web.
+                <br>Ele não é uma linguagem de programação, mas a espinha dorsal de qualquer site, responsável por dar
+                sentido e estrutura ao conteúdo que vemos no navegador.
+                <br>O curso da DIO é um excelente ponto de partida para dominar essa ferramenta e começar a construir
+                suas primeiras páginas.
+            </p>
+            <hr>
+
+        </header>
+        <h2>Índice</h2>
+        <ul>
+            <li><a href="#Introdução">Introdução</a></li>
+            <li><a href="#estrutura">Estrutura Html</a></li>
+            <li><a href="#forms">Formulários</a> </li>
+            <li><a href="#table">Criando tabelas</a></li>
+            <li><a href="#midia">Mídias Utilizando HTML</a></li>
+            <li><a href="#semantico">HTML Semântico</a></li>
+            <li><a href="#videos">Vídeos</a></li>
+        </ul>
+
+        <h2 id="Introdução">
+            Introdução ao HTML na Prática: A Estrutura Essencial
+        </h2>
+        <small><a href="#inicio">inicio</a></small>
+        <p>
+            Para começar a trabalhar com HTML, você precisa entender sua sintaxe básica, baseada em tags.
+            <br>Uma tag é um comando que se abre e se fecha, como &lt;h1&gt;Título&lt;/h1&gt;
+            <br>Algumas tags são de "auto-fechamento", como &lt;h1&gt; para uma quebra de linha.
+        </p>
+        <p>
+            Um documento HTML sempre segue a mesma estrutura:
+        </p>
+        <img src="/assets/estrutura html.jpg" alt="estrutura html">
+
+        <h2 id="estrutura">
+            Estruturando seu HTML + Formatações de Conteúdo
+        </h2>
+        <small><a href="#inicio">inicio</a></small>
+
+        <p>
+            A formatação básica do HTML vai além de apenas títulos e parágrafos.<br>
+            É essencial para organizar o conteúdo de forma lógica e acessível.
+        </p>
+
+        <p>
+            Tags de Título e Parágrafo:
+        </p>
+        <ul>
+            <li>
+                &lt;h1&gt; a &lt;h6&gt;: Usadas para títulos de diferentes níveis de importância.<br>
+                &lt;h1&gt; é o mais importante e deve ser usado apenas uma vez por página para o título principal.
+            </li>
+        </ul>
+
+        <p>
+            Formatação de Texto:
+        </p>
+        <ul>
+            <li>
+                &lt;strong&gt; ou &lt;b&gt;: Deixa o texto em negrito, indicando que é importante.
+            </li>
+            <li>
+                &lt;em&gt; ou &lt;i&gt;: Deixa o texto em itálico, indicando ênfase.
+            </li>
+            <li>
+                &lt;ul&gt; e &lt;li&gt;: Para criar uma lista não ordenada (com marcadores).
+            </li>
+            <li>
+                &lt;ol&gt; e &lt;li&gt;: Para criar uma lista ordenada (numerada).
+            </li>
+        </ul>
+        Exemplo:
+        </p>
+        <img src="/assets/tags.jpg" alt="Estruturação do texto html">
+        <br>
+        <h2 id="forms">Trabalhando com Formulários HTML</h2>
+        <small><a href="#inicio">inicio</a></small>
+        <p>
+            Formulários são o coração da interação em qualquer site, usados para coletar informações.<br>
+            Eles são construídos com a tag &lt;form&gt; e diferentes tipos de &lt;input&gt;.
+        </p>
+
+        <p>
+            Exemplo Básico de Formulário:
+        </p>
+
+        <img src="/assets/forms.jpg" alt="Exemplo de Formulário HTML">
+        <ul>
+            <li>
+                &lt;form&gt;: O contêiner principal. O atributo action define para onde os dados serão enviados,<br>
+                e method especifica como (geralmente GET ou POST).
+            </li>
+
+            <li>
+                &lt;label&gt;: Associa um texto a um campo de entrada (&lt;input&gt;).<br>
+                O atributo for deve corresponder ao id do &lt;input&gt;.<br>
+                Isso melhora a acessibilidade, pois ao clicar no texto, o campo é ativado.
+            </li>
+
+            <li>
+                &lt;input&gt;: A tag mais versátil. O atributo type define o tipo de campo (ex: text, password,
+                email).<br>
+                O name é crucial para identificar os dados no servidor.
+            </li>
+        </ul>
+        <h2 id="table">Criando Tabelas HTML</h2>
+        <small><a href="#inicio">inicio</a></small>
+        <p>
+            Tabelas são usadas para exibir dados tabulares de forma clara e organizada,<br>
+            como preços de produtos, horários ou informações estatísticas.
+        </p>
+
+        <p>
+            Estrutura de Tabela:
+        </p>
+        <img src="/assets/table.jpg" alt="Exemplo de Tabela HTML">
+        <br><br>
+        <li>
+            &lt;label&gt;: Associa um texto a um campo de entrada (&lt;input&gt;).<br>
+            O atributo for deve corresponder ao id do &lt;input&gt;.<br>
+            Isso melhora a acessibilidade, pois ao clicar no texto, o campo é ativado.
+        </li>
+
+        <li>
+            &lt;input&gt;: A tag mais versátil. O atributo type define o tipo de campo (ex: text, password,
+            email).<br>
+            O name é crucial para identificar os dados no servidor.
+        </li>
+        </ul>
+        <h2 id="midia">Trabalhando com Mídias Utilizando HTML</h2>
+        <small><a href="#inicio">inicio</a></small>
+        <p>
+            Tornar a página visualmente rica é fácil com HTML.<br><br>
+            Imagens:<br><br>
+            A tag &lt;img&gt; é usada para exibir imagens. Os atributos src (caminho para a imagem) e alt (texto
+            alternativo) são essenciais.<br>
+            O alt é fundamental para acessibilidade e para quando a imagem não carrega.
+        </p>
+        <img src="/assets/img.jpg" alt="Exemplo de Imagem HTML">
+        <p>
+            Vídeos e Áudios:<br><br>
+            As tags &lt;video&gt; e &lt;audio&gt; embutem mídias de forma nativa.<br>
+            O atributo controls adiciona os controles de reprodução (play, pause, volume, etc.).
+        </p>
+        <img src="/assets/video.jpg" alt="exemplo de Vídeo e audio HTML">
+
+        <h2 id="semantico">Entendendo o HTML Semântico</h2>
+        <small><a href="#inicio">inicio</a></small>
+        <p>
+            Entendendo o HTML Semântico<br>
+            HTML Semântico é a prática de usar tags que descrevem o significado do seu conteúdo, e não apenas sua
+            apresentação.<br>
+            Isso melhora a acessibilidade, ajuda o SEO e torna o código mais compreensível.<br><br>
+            Exemplo:<br><br>
+            Em vez de:
+        </p>
+        <img src="/assets/semantica_1.jpg" alt="Exemplo de mal uso do HTML semântico">
+
+        <p>Use tags semânticas:</p>
+        <img src="/assets/semantica_2.jpg" alt="exemplo de bom uso do HTML semântico">
+        <p>Principais Tags Semânticas:</p>
+        <ul>
+            <li>&lt;header&gt;: Introdução e navegação do site.</li>
+            <li>&lt;nav&gt;: Contém os links de navegação principal.</li>
+            <li>&lt;main&gt;: Conteúdo principal único da página.</li>
+            <li>&lt;article&gt;: Um bloco de conteúdo independente, como um post de blog ou uma notícia.</li>
+            <li>&lt;section&gt;: Agrupa conteúdo relacionado.</li>
+            <li>&lt;footer&gt;: Contém o rodapé da página.</li>
+        </ul>
+        <P>Esses conceitos, aprofundados com o curso da DIO, me trouxe uma base sólida para criar páginas web bem-estruturadas e profissionais.</P>
+
+        h2
+        <h2 id="videos">Videos</h2>
+        <small><a href="#inicio">inicio</a></small>
+        <br>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/wX8lGb5yH3s?si=1kECsMbZzxcttICc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        
+        <footer></footer>
+    </main>
+
+</body>
+
+</html>
